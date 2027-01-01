@@ -1,8 +1,0 @@
-[{
-      "relation": ["delegate_permission/common.handle_all_urls"],
-      "target": {
-        "namespace": "android_app",
-        "package_name": "io.github.roussibara_lang.twa",
-        "sha256_cert_fingerprints": ["C6:98:3F:AA:B7:F4:06:23:9B:5F:97:90:2A:F0:21:55:BF:D1:5A:48:FB:36:9B:96:EE:70:46:61:12:2D:FD:7E"]
-      }
-    }]
